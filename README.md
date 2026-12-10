@@ -1,5 +1,5 @@
 # EXP 08 : Responsive Web Design using Bootstrap
-## Date:08/12/2026
+## Date:03/12/2026
 
 ## AIM:
 To create a simplified clone of Dribbble (https://dribbble.com/) landing page.
